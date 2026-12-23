@@ -15,13 +15,13 @@ My projects explore how software can turn complex systems into tools that are ea
 
 ## Other work
 
-- **Sagittarius Sentinel** — local-first Android and Windows assistant; specialized command routing and workflow previews.
-- **Create: Commerce** — Minecraft Create add-on; player-run shops, storage and currency systems. Alpha prototype.
-- **The Eight: Fracture of Tomorrow** — Godot 2D action prototype with a two-crew campaign framework and pass-and-play.
+- **[Sagittarius Sentinel](https://github.com/anchit77702/sagittarius-sentinel)** — local-first Android and Windows assistant; specialized command routing and workflow previews.
+- **[Create: Commerce](https://github.com/anchit77702/create-commerce)** — Minecraft Create add-on; player-run shops, storage and currency systems. Alpha prototype.
+- **[The Eight: Fracture of Tomorrow](https://github.com/anchit77702/the-eight)** — Godot 2D action prototype with a two-crew campaign framework and pass-and-play.
 - **[Business Royal](https://github.com/anchit77702/monoply)** — property-trading board-game design and historical asset archive; not a playable release in that repository.
-- **Mall Tycoon** — mall construction and tenant-management simulation concept.
+- **[Mall Tycoon](https://github.com/anchit77702/mall-tycoon)** — mall construction and tenant-management simulation concept.
 
-The first three projects have development previews; public source releases are not yet available. Mall Tycoon is a design concept.
+Sentinel's standalone routing demo, the recovered Create: Commerce v0.2.1-alpha source and The Eight's Godot v1.5 placeholder-art preview are publicly available. Mall Tycoon remains a design concept. RoomCraft's development repository is private; the public store page remains available.
 
 ## Technical interests
 
