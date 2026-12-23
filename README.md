@@ -19,9 +19,9 @@ My projects explore how software can turn complex systems into tools that are ea
 - **[Create: Commerce](https://github.com/anchit77702/create-commerce)** — Minecraft Create add-on; player-run shops, storage and currency systems. Alpha prototype.
 - **[The Eight: Fracture of Tomorrow](https://github.com/anchit77702/the-eight)** — Godot 2D action prototype with a two-crew campaign framework and pass-and-play.
 - **[Business Royal](https://github.com/anchit77702/monoply)** — property-trading board-game design and historical asset archive; not a playable release in that repository.
-- **[Mall Tycoon](https://github.com/anchit77702/mall-tycoon)** — mall construction and tenant-management simulation concept.
+- **[Mall Tycoon](https://github.com/anchit77702/mall-tycoon)** — playable Godot 3D mall-owner simulation with construction, tenants, visitors and daily economics; 55 integration checks passed.
 
-Sentinel's standalone routing demo, the recovered Create: Commerce v0.2.1-alpha source and The Eight's Godot v1.5 placeholder-art preview are publicly available. Mall Tycoon remains a design concept. RoomCraft's development repository is private; the public store page remains available.
+Sentinel's standalone routing demo, the recovered Create: Commerce v0.2.1-alpha source and The Eight's Godot v1.5 placeholder-art preview are publicly available. Mall Tycoon has a playable v0.1 Godot prototype. RoomCraft's development repository is private; the public store page remains available.
 
 ## Technical interests
 
