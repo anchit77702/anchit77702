@@ -11,6 +11,7 @@ My projects explore how software can turn complex systems into tools that are ea
 | [ZipForge](https://github.com/anchit77702/zipforge-release) | Converts a text-based directory tree into a downloadable project ZIP, with optional local AI-generated boilerplate. | Browser-based utility |
 | [GrowingBrain](https://github.com/anchit77702/neural-ai) | Builds a local knowledge graph, learns typed relationships, and explores multi-hop inference and conversation. | Research prototype; setup smoke-tested |
 | [RoomCraft](https://teaguy777.itch.io/roomcraft) | 3D PC-building, room-renovation and business simulation in Juniper City. | [Windows Early Access on itch.io](https://teaguy777.itch.io/roomcraft) |
+| [CITYSWARM](https://github.com/anchit77702/Quantum-Inspired-Intelligent-Traffic-Route-Optimization) | Constraint-driven synthetic traffic simulation and forecast-informed route comparison. | Python prototype; core smoke-tested |
 
 ## Technical interests
 
