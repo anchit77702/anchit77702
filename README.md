@@ -10,7 +10,7 @@ My projects explore how software can turn complex systems into tools that are ea
 |---|---|---|
 | [ZipForge](https://github.com/anchit77702/zipforge-release) | Converts a text-based directory tree into a downloadable project ZIP, with optional local AI-generated boilerplate. | Browser-based utility |
 | [GrowingBrain](https://github.com/anchit77702/neural-ai) | Builds a local knowledge graph, learns typed relationships, and explores multi-hop inference and conversation. | Research prototype; setup smoke-tested |
-| [Gaming Room Renovator](https://github.com/anchit77702/gaming-room-builder-simulator) | Design notes for a room-renovation and business simulation game. | Design archive; not a playable release |
+| [RoomCraft](https://github.com/anchit77702/game-project) | 3D PC-building, room-renovation and business simulation in Juniper City. | [Windows Early Access on itch.io](https://teaguy777.itch.io/roomcraft) |
 
 ## Technical interests
 
