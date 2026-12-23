@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Anchit 👋
 
-<!--
-**anchit77702/anchit77702** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I build practical developer tools, experimental local AI systems, and simulation games.**
 
-Here are some ideas to get you started:
+My projects explore how software can turn complex systems into tools that are easy to use, test, and improve.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it does | Status |
+|---|---|---|
+| [ZipForge](https://github.com/anchit77702/zipforge-release) | Converts a text-based directory tree into a downloadable project ZIP, with optional local AI-generated boilerplate. | Browser-based utility |
+| [GrowingBrain](https://github.com/anchit77702/neural-ai) | Builds a local knowledge graph, learns typed relationships, and explores multi-hop inference and conversation. | Research prototype; setup smoke-tested |
+| [Gaming Room Renovator](https://github.com/anchit77702/gaming-room-builder-simulator) | Design notes for a room-renovation and business simulation game. | Design archive; not a playable release |
+
+## Technical interests
+
+- **Local AI and reasoning:** Python, knowledge graphs, memory, inference, local models
+- **Game development:** Godot, GDScript, gameplay simulation, 3D systems
+- **Developer tools:** JavaScript, HTML/CSS, automation, and practical workflows
+
+## How I work
+
+I enjoy taking an idea from a prototype to something usable: building features, testing behavior, documenting setup, and iterating on what doesn't work yet.
+
+The featured repositories include setup instructions, implementation notes, and honest limitations. Older exploratory repositories are retained as project history.
+
+---
+
+Thanks for exploring my work.
