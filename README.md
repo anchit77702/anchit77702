@@ -10,7 +10,7 @@ My projects explore how software can turn complex systems into tools that are ea
 |---|---|---|
 | [ZipForge](https://github.com/anchit77702/zipforge-release) | Converts a text-based directory tree into a downloadable project ZIP, with optional local AI-generated boilerplate. | Browser-based utility |
 | [GrowingBrain](https://github.com/anchit77702/neural-ai) | Builds a local knowledge graph, learns typed relationships, and explores multi-hop inference and conversation. | Research prototype; setup smoke-tested |
-| [RoomCraft](https://github.com/anchit77702/game-project) | 3D PC-building, room-renovation and business simulation in Juniper City. | [Windows Early Access on itch.io](https://teaguy777.itch.io/roomcraft) |
+| [RoomCraft](https://teaguy777.itch.io/roomcraft) | 3D PC-building, room-renovation and business simulation in Juniper City. | [Windows Early Access on itch.io](https://teaguy777.itch.io/roomcraft) |
 
 ## Technical interests
 
@@ -22,7 +22,7 @@ My projects explore how software can turn complex systems into tools that are ea
 
 I enjoy taking an idea from a prototype to something usable: building features, testing behavior, documenting setup, and iterating on what doesn't work yet.
 
-The featured repositories include setup instructions, implementation notes, and honest limitations. Older exploratory repositories are retained as project history.
+The featured repositories include setup instructions, implementation notes, and honest limitations. Older exploratory repositories are retained as project history. RoomCraft is a commercial Early Access project; its development repository is not intended for public distribution.
 
 ---
 
