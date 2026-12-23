@@ -13,6 +13,16 @@ My projects explore how software can turn complex systems into tools that are ea
 | [RoomCraft](https://teaguy777.itch.io/roomcraft) | 3D PC-building, room-renovation and business simulation in Juniper City. | [Windows Early Access on itch.io](https://teaguy777.itch.io/roomcraft) |
 | [CITYSWARM](https://github.com/anchit77702/Quantum-Inspired-Intelligent-Traffic-Route-Optimization) | Constraint-driven synthetic traffic simulation and forecast-informed route comparison. | Python prototype; core smoke-tested |
 
+## Other work
+
+- **Sagittarius Sentinel** — local-first Android and Windows assistant; specialized command routing and workflow previews.
+- **Create: Commerce** — Minecraft Create add-on; player-run shops, storage and currency systems. Alpha prototype.
+- **The Eight: Fracture of Tomorrow** — Godot 2D action prototype with a two-crew campaign framework and pass-and-play.
+- **[Business Royal](https://github.com/anchit77702/monoply)** — property-trading board-game design and historical asset archive; not a playable release in that repository.
+- **Mall Tycoon** — mall construction and tenant-management simulation concept.
+
+The first three projects have development previews; public source releases are not yet available. Mall Tycoon is a design concept.
+
 ## Technical interests
 
 - **Local AI and reasoning:** Python, knowledge graphs, memory, inference, local models
